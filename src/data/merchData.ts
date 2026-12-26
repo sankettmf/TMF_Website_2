@@ -358,7 +358,7 @@ export const testimonials: Testimonial[] = [
   {
     id: 'g-r1',
     name: 'Anushka Patil',
-    product: 'T-Shirt / Hoodie',
+    product: 'T-Shirt and Hoodie',
     review: `Absolutely loved this T-shirt! Print quality is clear, sharp and premium. Fabric is soft and fitting is perfect. Must buy for every Virat fan! 👑❤️
 Best Virat Kohli T-shirt I have bought. Front and back both prints are super clear. Quality 10/10, worth every rupee.Thank youu the merch foundry 🧿
 This hoodie is not just clothing, it's an attitude. 18 on the front says everything, and the back print "The Bat Is Not Toy, Its A Weapon" hits different. Wearing this feels like carrying King's legacy, the back artwork is so detailed and powerful. Superb print, heavy fabric, perfect for winter. Unrivaled print, unrivaled quality. Just like No. 18. 👑🔥`,
@@ -369,6 +369,7 @@ This hoodie is not just clothing, it's an attitude. 18 on the front says everyth
   {
     id: 'g-r2',
     name: 'Harsh Patil',
+    product: 'T-Shirt',
     review: 'Loved how my custom printed T-shirt turned out—sharp print, great fabric, and exact finish..',
     rating: 5,
     avatarText: 'HP',
@@ -377,6 +378,7 @@ This hoodie is not just clothing, it's an attitude. 18 on the front says everyth
   {
     id: 'g-r3',
     name: 'Dipak Kadam',
+    product: 'T-Shirts',
     review: 'Got two custom T-shirts printed from The Merch Foundry as per our design requirements, and we are genuinely impressed. The fabric quality is super comfortable and durable, and the print quality is crisp and vibrant. Complete satisfaction with the final output—easily one of the best custom T-shirt printing services in Nashik',
     rating: 5,
     avatarText: 'DK',
@@ -385,6 +387,7 @@ This hoodie is not just clothing, it's an attitude. 18 on the front says everyth
   {
     id: 'g-r4',
     name: 'Omkar Borude',
+    product: 'T-Shirt And Ceramic Mug',
     review: 'I got a T-shirt and a mug printed here, and I found the quality to be excellent. The prices are also quite affordable. If you’re looking to get something printed, definitely check out TMF. Thank you, TMF! 🫶🏻🤍',
     rating: 5,
     avatarText: 'OB',
@@ -393,6 +396,7 @@ This hoodie is not just clothing, it's an attitude. 18 on the front says everyth
   {
     id: 'g-r5',
     name: 'Devendra Ahire',
+    product: 'T-Shirt',
     review: 'BEST PRRINTING QUALITY EVER IN NASHIK',
     rating: 5,
     avatarText: 'DA',
@@ -401,6 +405,7 @@ This hoodie is not just clothing, it's an attitude. 18 on the front says everyth
   {
     id: 'g-r6',
     name: 'Rishikesh Parkhe',
+    product: 'Ceramic Mug',
     review: 'Ordered custom printed mugs from The Merch Foundry in Nashik, and the print quality is amazing! Best And Quality Custom mug printing in Store Nashik!',
     rating: 5,
     avatarText: 'RP',
