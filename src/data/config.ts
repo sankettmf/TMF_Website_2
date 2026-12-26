@@ -39,6 +39,9 @@ export interface BusinessConfig {
   };
   mapEmbedUrl: string;
   mobileMapEmbedUrl: string;
+  googleReviewsUrl: string;
+  googleReviewsEndpoint?: string;
+  googleReviewsEmbedUrl?: string;
 }
 
 export const businessConfig: BusinessConfig = {
@@ -76,7 +79,15 @@ export const businessConfig: BusinessConfig = {
   // Embedded Google Map centered on The Merch Foundry, Dhruv Nagar, Nashik with red pin marker
   mapEmbedUrl: 'https://maps.google.com/maps?q=The+Merch+Foundry,+Nashik&t=&z=16&ie=UTF8&iwloc=&output=embed',
   // Mobile neighborhood-level Google Map framing (Gangapur, Sadhana, Someshwar, DMart Anandvalli, Satpur, Shramik Nagar)
-  mobileMapEmbedUrl: 'https://maps.google.com/maps?q=The+Merch+Foundry,+Nashik&t=&z=13&ie=UTF8&iwloc=&output=embed'
+  mobileMapEmbedUrl: 'https://maps.google.com/maps?q=The+Merch+Foundry,+Nashik&t=&z=13&ie=UTF8&iwloc=&output=embed',
+  // Direct Google Business Profile / Reviews URL (can be overridden via VITE_GOOGLE_REVIEWS_URL)
+  googleReviewsUrl:
+    import.meta.env.VITE_GOOGLE_REVIEWS_URL?.trim() ||
+    'https://www.google.com/maps/place/The+Merch+Foundry/@20.0112394,73.7138725,17z/data=!3m1!4b1!4m6!3m5!1s0x3bddedea46bc99d1:0xdd79c79cd35b7c6!8m2!3d20.0112344!4d73.7164528!16s%2Fg%2F11p2gbpkn2?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D',
+  // Optional serverless/proxy endpoint returning JSON reviews (never place private API keys client-side)
+  googleReviewsEndpoint: import.meta.env.VITE_GOOGLE_REVIEWS_ENDPOINT?.trim() || undefined,
+  // Optional HTTPS third-party Google Reviews widget iframe URL (e.g., Elfsight / Trustindex / EmbedSocial)
+  googleReviewsEmbedUrl: import.meta.env.VITE_GOOGLE_REVIEWS_EMBED_URL?.trim() || undefined
 };
 
 /**

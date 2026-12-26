@@ -46,11 +46,13 @@ export interface GalleryItem {
 export interface Testimonial {
   id: string;
   name: string;
-  role: string;
-  organization: string;
+  role?: string;
+  organization?: string;
+  product?: string;
   review: string;
   rating: number;
   avatarText: string;
+  source?: 'google';
 }
 
 export interface FAQItem {
@@ -281,7 +283,7 @@ export const whyChooseUsCards = [
 export const galleryItems: GalleryItem[] = [
   {
     id: 'g1',
-    title: 'Hoops & Panels Oversized Streetwear Tee',
+    title: 'Hoops & Panels Regular Streetwear Tee',
     category: 'T-Shirts',
     method: 'Manga Comic Series — High-Density DTF Print',
     imageUrl: publicAsset('assets/aistudio/download__9__87015125.jpg'),
@@ -354,40 +356,55 @@ export const statsCounters = [
 
 export const testimonials: Testimonial[] = [
   {
-    id: 't1',
-    name: 'Siddharth Deshmukh',
-    role: 'Convener',
-    organization: 'Sandip University Youth Fest',
-    review: 'Bought a few custom T-shirts for our group and the stitching, cloth quality, and color sharpness turned out really clean. Truly the best quality custom T-shirt work in Nashik.',
+    id: 'g-r1',
+    name: 'Anushka Patil',
+    product: 'T-Shirt / Hoodie',
+    review: `Absolutely loved this T-shirt! Print quality is clear, sharp and premium. Fabric is soft and fitting is perfect. Must buy for every Virat fan! 👑❤️
+Best Virat Kohli T-shirt I have bought. Front and back both prints are super clear. Quality 10/10, worth every rupee.Thank youu the merch foundry 🧿
+This hoodie is not just clothing, it's an attitude. 18 on the front says everything, and the back print "The Bat Is Not Toy, Its A Weapon" hits different. Wearing this feels like carrying King's legacy, the back artwork is so detailed and powerful. Superb print, heavy fabric, perfect for winter. Unrivaled print, unrivaled quality. Just like No. 18. 👑🔥`,
     rating: 5,
-    avatarText: 'SD'
+    avatarText: 'AP',
+    source: 'google'
   },
   {
-    id: 't2',
-    name: 'Pooja Kulkarni',
-    role: 'Founder',
-    organization: 'Roast & Roast Cafe, Gangapur Rd',
-    review: 'Our staff polo t-shirts and branded coffee mugs look ultra professional. Even after 40 commercial kitchen machine washes, the embroidery and ceramic prints remain pristine.',
+    id: 'g-r2',
+    name: 'Harsh Patil',
+    review: 'Loved how my custom printed T-shirt turned out—sharp print, great fabric, and exact finish..',
     rating: 5,
-    avatarText: 'PK'
+    avatarText: 'HP',
+    source: 'google'
   },
   {
-    id: 't3',
-    name: 'Aditya Patil',
-    role: 'Lead Singer',
-    organization: 'Godavari Groove Indie Band',
-    review: "Got custom T-shirts printed here on short notice and didn't expect the quality to be this clean. Definitely the best quality custom merch in Nashik!",
+    id: 'g-r3',
+    name: 'Dipak Kadam',
+    review: 'Got two custom T-shirts printed from The Merch Foundry as per our design requirements, and we are genuinely impressed. The fabric quality is super comfortable and durable, and the print quality is crisp and vibrant. Complete satisfaction with the final output—easily one of the best custom T-shirt printing services in Nashik',
     rating: 5,
-    avatarText: 'AP'
+    avatarText: 'DK',
+    source: 'google'
   },
   {
-    id: 't4',
-    name: 'Neha Shinde',
-    role: 'HR Manager',
-    organization: 'FinEdge Technologies Nashik',
-    review: "Thank you The Merch Foundry! Bought custom T-shirts from here and the fabric feel and print finish exceeded expectations. Easily the best quality we've seen in Nashik.",
+    id: 'g-r4',
+    name: 'Omkar Borude',
+    review: 'I got a T-shirt and a mug printed here, and I found the quality to be excellent. The prices are also quite affordable. If you’re looking to get something printed, definitely check out TMF. Thank you, TMF! 🫶🏻🤍',
     rating: 5,
-    avatarText: 'NS'
+    avatarText: 'OB',
+    source: 'google'
+  },
+  {
+    id: 'g-r5',
+    name: 'Devendra Ahire',
+    review: 'BEST PRRINTING QUALITY EVER IN NASHIK',
+    rating: 5,
+    avatarText: 'DA',
+    source: 'google'
+  },
+  {
+    id: 'g-r6',
+    name: 'Rishikesh Parkhe',
+    review: 'Ordered custom printed mugs from The Merch Foundry in Nashik, and the print quality is amazing! Best And Quality Custom mug printing in Store Nashik!',
+    rating: 5,
+    avatarText: 'RP',
+    source: 'google'
   }
 ];
 
