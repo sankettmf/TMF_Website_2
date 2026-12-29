@@ -671,5 +671,9 @@ a[class*="bg-[#E5382C]"]:not([class*="rounded-full"]):not(.no-shine):hover::afte
   .social-links-row a:nth-child(3) svg {
     animation-delay: 0.9s;
   }
+
+  .social-links-row a:nth-child(4) svg {
+    animation-delay: 1.35s;
+  }
 }
 
